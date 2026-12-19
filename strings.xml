@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="a11y_desc">Lets Jarvis press buttons, scroll, type and go back or home when you ask him to. He can also read the text on screen to understand what you are looking at.</string>
+</resources>
